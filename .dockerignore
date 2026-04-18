@@ -1,0 +1,12 @@
+# Docker 相关
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# 数据卷
+transcripts/
+logs/
+
+# 数据库
+*.db
+*.sqlite
